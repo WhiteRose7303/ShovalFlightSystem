@@ -1,0 +1,18 @@
+
+{
+  "name": "Shoval's Team Manager",
+  "short_name": "Shoval's Team",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "description": "מערכת לניהול חניכי טיסה וסימולטור - שובל",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3122/3122330.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
